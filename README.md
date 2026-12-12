@@ -41,5 +41,5 @@ Meridian Retail wants to understand how its sales perform across time, places, p
 - One order (RT0381) has no date, so it appears in the overall totals but not in the monthly view.
 
 ## Files
-- [Excel workbook]
-- [Dashboard.pdf]
+- [Excel workbook] (Project.xlsx)
+- [Dashboard.pdf] (Dashboard.pdf)
