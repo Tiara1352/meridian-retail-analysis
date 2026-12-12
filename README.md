@@ -42,4 +42,4 @@ Meridian Retail wants to understand how its sales perform across time, places, p
 
 ## Files
 - [Excel workbook] (Project.xlsx)
-- [Dashboard.pdf] (Dashboard.pdf)
+- [Written report] (Dashboard.pdf)
